@@ -4,8 +4,6 @@
 
 </div>
 
----
-
 ## About me
 
 I'm an Electrical & Electronics Engineering student at **Istanbul Medipol University**, based in Istanbul, Türkiye.
