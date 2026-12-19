@@ -15,10 +15,6 @@
 
 I'm an Electrical & Electronics Engineering student at **Istanbul Medipol University**, based in Istanbul, Türkiye.
 
----
-
-## GitHub Stats
-
 <div align="center">
 
 <img src="assets/stats.svg" width="100%" alt="GitHub statistics for emrefbulut" />
