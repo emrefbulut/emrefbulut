@@ -3,18 +3,15 @@
 <img src="assets/header.svg" width="100%" alt="Emre Bulut - Electrical &amp; Electronics Engineering Student" />
 
 
+
+
 <img src="https://komarev.com/ghpvc/?username=emrefbulut&label=Profile%20views&color=1F6FEB&style=for-the-badge" alt="Profile views" />
 
 </div>
-
 ---
-
 ## About me
-
 I'm an Electrical & Electronics Engineering student at **Istanbul Medipol University**, based in Istanbul, Türkiye.
-
 ---
-
 ## GitHub Stats
 
 <div align="center">
